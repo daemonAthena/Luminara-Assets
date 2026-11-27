@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Council Era/Classes/Factions.md",
+                "file": "3. Council Era/Classes/The Maidens.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Factions"
+              "title": "The Maidens"
             }
           }
         ]
@@ -108,7 +108,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3. Council Era/Classes/Factions.md",
+                "file": "3. Council Era/Classes/The Maidens.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3. Council Era/Classes/Factions.md",
+                "file": "3. Council Era/Classes/The Maidens.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -141,7 +141,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3. Council Era/Classes/Factions.md",
+                "file": "3. Council Era/Classes/The Maidens.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,9 +193,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "3. Council Era/Classes/Factions.md",
+    "3. Council Era/Classes/The Maidens.md",
     "3. Council Era/Classes/Harpies.md",
     "3. Council Era/Classes/Luddites.md",
-    "3. Council Era/Classes/Factions.md",
     "3. Council Era/Classes/Exconventica.md",
     "3. Council Era/Organizations/Order of the Flower.md",
     "Hello World.txt",
@@ -210,7 +211,6 @@
     "3. Council Era/Classes/Romanticists.md",
     "3. Council Era/Organizations/Young Modellians.md",
     "3. Council Era/Organizations/Council of Angels.md",
-    "3. Council Era/Classes/Untitled.md",
     "2. Kingdom Era/Culture/Artemai.md",
     "Untitled.md",
     "3. Council Era/_system/templates/Music.md",

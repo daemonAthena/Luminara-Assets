@@ -22,7 +22,7 @@ At the start of our great nation we boldly declared a **promise** that girls wou
 Memory is sequential. Memory is volataile. The world mimics memory unfolding in a CPU.
 
 
-## Girl Syndicate
+## The Maidens
 
 
 
