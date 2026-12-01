@@ -11,14 +11,15 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "3. Council Era/index.md",
-                "mode": "source",
-                "source": false
+                "aFile": ".obsidian/app.json",
+                "bFile": ".obsidian/app.json",
+                "aRef": "HEAD",
+                "bRef": ""
               },
-              "icon": "lucide-file",
-              "title": "index"
+              "icon": "diff",
+              "title": "Diff: app.json  (Index)"
             }
           }
         ]
@@ -122,7 +123,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3. Council Era/index.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -141,7 +141,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Untitled 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -149,9 +148,19 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "e263de34a1f08b5c",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       },
       {
         "id": "7dbf249589a18374",
@@ -181,17 +190,21 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "homepage:Open homepage": false,
       "templates:Insert template": false,
       "graph:Open graph view": false,
       "command-palette:Open command palette": true,
       "switcher:Open quick switcher": true,
-      "iconic:Open rulebook": true,
-      "github-sync:Sync with Remote": false
+      "iconic:Open rulebook": true
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "3. Council Era/index.md",
+    "3. Council Era/Classes/Factions.md",
+    "3. Council Era/Organizations/Maidens.md",
+    "3. Council Era/Characters/Aeonna.md",
     "Untitled 1.md",
     "Untitled.md",
     "3. Council Era/Classes/The Maidens.md",
@@ -205,7 +218,6 @@
     "3. Council Era/images/Pasted image 20261127030740.png",
     "3. Council Era/Classes/Polities/Untitled.md",
     "3. Council Era/Classes/Polities",
-    "3. Council Era/Classes/Factions.md",
     "3. Council Era/Classes/Harpies.md",
     "3. Council Era/Classes/Luddites.md",
     "3. Council Era/Classes/Exconventica.md",
@@ -218,7 +230,6 @@
     "3. Council Era/Luminara Calendar.md",
     "3. Council Era/Characters/Belial.md",
     "2. Kingdom Era/People/Calantha.md",
-    "3. Council Era/index.md",
     "3. Council Era/Classes/Romanticists.md",
     "3. Council Era/Organizations/Young Modellians.md",
     "3. Council Era/Organizations/Council of Angels.md",
@@ -227,8 +238,6 @@
     "3. Council Era/_system/templates/Character.md",
     "3. Council Era/_system/templates/Technology.md",
     "3. Council Era/_system/templates/Organizations.md",
-    "3. Council Era/_system/templates/Locations.md",
-    "2. Kingdom Era/index.md",
-    "3. Council Era/Characters/Zenia.md"
+    "3. Council Era/_system/templates/Locations.md"
   ]
 }

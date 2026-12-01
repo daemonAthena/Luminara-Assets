@@ -17,8 +17,13 @@ Many of the conservative factions are derived from polycule [[cadres]] of techno
 
 At the start of our great nation we boldly declared a **promise** that girls would be unimpeded in their quest for freedom and care.
 
+<<<<<<< HEAD
 ## AI Functionalism
 
+=======
+## 
+adsad
+>>>>>>> 46ff062ea11027f1581e2cb64143425f4d03f0ed
 Memory is sequential. Memory is volataile. The world mimics memory unfolding in a CPU.
 
 
