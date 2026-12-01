@@ -13,13 +13,12 @@
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": ".obsidian/app.json",
-                "bFile": ".obsidian/app.json",
-                "aRef": "HEAD",
-                "bRef": ""
+                "aFile": "3. Council Era/Characters/Nadia.md",
+                "bFile": "3. Council Era/Characters/Nadia.md",
+                "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: app.json  (Index)"
+              "title": "Diff: Nadia  (Working Tree)"
             }
           }
         ]
@@ -201,6 +200,7 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "3. Council Era/Characters/Nadia.md",
     "3. Council Era/index.md",
     "3. Council Era/Classes/Factions.md",
     "3. Council Era/Organizations/Maidens.md",
@@ -237,7 +237,6 @@
     "3. Council Era/_system/templates/Music.md",
     "3. Council Era/_system/templates/Character.md",
     "3. Council Era/_system/templates/Technology.md",
-    "3. Council Era/_system/templates/Organizations.md",
-    "3. Council Era/_system/templates/Locations.md"
+    "3. Council Era/_system/templates/Organizations.md"
   ]
 }
