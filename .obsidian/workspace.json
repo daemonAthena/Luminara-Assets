@@ -11,14 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "3. Council Era/Characters/Nadia.md",
-                "bFile": "3. Council Era/Characters/Nadia.md",
-                "aRef": ""
+                "file": "3. Council Era/Characters/Nadia.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Nadia  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Nadia"
             }
           }
         ]
@@ -200,8 +200,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "3. Council Era/Characters/Nadia.md",
     "3. Council Era/index.md",
+    "3. Council Era/Characters/Nadia.md",
     "3. Council Era/Classes/Factions.md",
     "3. Council Era/Organizations/Maidens.md",
     "3. Council Era/Characters/Aeonna.md",
