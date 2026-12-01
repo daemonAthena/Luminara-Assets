@@ -48,7 +48,7 @@ She is a trauma survivor who developed a selfish and ruthless streak. She wanted
 
 ## Relationships
 
-She adopted [[Belial]] and had a rocky relationship with her. While it started off very strong and solid, her disregard for Belial's safety created distrust and disgust. Nadia was very traumatized and failed to show Belial the love she needed.
+She adopted [[Belial]]. While it started off strong and solid with Belial finally getting the missing parent she always longed for, Nadia's disregard for Belial's safety created distrust and disgust. Nadia was traumatized and failed to show Belial the love she needed.
 ## Trivia
 
 
