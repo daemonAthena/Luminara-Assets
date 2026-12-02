@@ -11,14 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "3. Council Era/Characters/Nadia.md",
-                "mode": "source",
-                "source": false
+                "aFile": "3. Council Era/Organizations/Maidens.md",
+                "bFile": "3. Council Era/Organizations/Maidens.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Nadia"
+              "icon": "diff",
+              "title": "Diff: Maidens  (Working Tree)"
             }
           }
         ]
@@ -91,7 +91,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 243.0375633239746
+    "width": 335.3389549255371
   },
   "right": {
     "id": "f11044648effa49f",
@@ -201,9 +201,11 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "3. Council Era/index.md",
+    "3. Council Era/Organizations/Maidens.md",
+    "3. Council Era/lyrics/Luminara, I remember you.md",
+    "3. Council Era/Technology/Shell.md",
     "3. Council Era/Characters/Nadia.md",
     "3. Council Era/Classes/Factions.md",
-    "3. Council Era/Organizations/Maidens.md",
     "3. Council Era/Characters/Aeonna.md",
     "Untitled 1.md",
     "Untitled.md",
@@ -235,8 +237,6 @@
     "3. Council Era/Organizations/Council of Angels.md",
     "2. Kingdom Era/Culture/Artemai.md",
     "3. Council Era/_system/templates/Music.md",
-    "3. Council Era/_system/templates/Character.md",
-    "3. Council Era/_system/templates/Technology.md",
-    "3. Council Era/_system/templates/Organizations.md"
+    "3. Council Era/_system/templates/Character.md"
   ]
 }
