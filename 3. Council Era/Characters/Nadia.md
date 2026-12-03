@@ -41,13 +41,14 @@ Her court martial of Artemis comes across as an unnecessary escalation bringing 
 ### Death
 She sacrificed her life for Belial in battle with Dacia, she may have struggled with showing her love to Belial, but this was her last act of kindness to her 
  
-Her biggest regret before death was not telling Belial what she knew about the Gorgons sentience because she wasn't allowed to disclose it to her.  
+Her biggest regret before death was not telling Belial what she knew about the Gorgon's sentience because she wasn't allowed to disclose it to her.  
 
 ## Personality
 She is a trauma survivor who developed a selfish and ruthless streak. She wanted nothing more than to earn her own spot on the council. Through her trauma, she became apathetic to others around her. She finally let her guard down and showed compassion for Belial, sacrificing herself in the end. 
 
 ## Relationships
 
+She adopted [[Belial]]. While it started off strong and solid with Belial finally getting the missing parent she always longed for, Nadia's disregard for Belial's safety created distrust and disgust. Nadia was traumatized and failed to show Belial the love she needed.
 ## Trivia
 
 
