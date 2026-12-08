@@ -48,7 +48,9 @@ She is a trauma survivor who developed a selfish and ruthless streak. She wanted
 
 ## Relationships
 
-She adopted [[Belial]]. While it started off strong and solid with Belial finally getting the missing parent she always longed for, Nadia's disregard for Belial's safety created distrust and disgust. Nadia was traumatized and failed to show Belial the love she needed.
+Nadia adopted [[Belial]] and it was a great pairing for a while. Belial was finally able to have the motherly figure in her life that she was always missing, it was very tough love though. Their relationship was not passionate or sexual. Nadia acted as though her professionalism prevented her from doing this, but the real truth is that she was afraid to let anyone close. Nadia was traumatized and failed to show Belial the love she needed.
+
+Their relationship soured when Ampersat and Belial fought, with Nadia doing nothing and stating that they can learn the hard way. After that, it was never the same. Nadia's disregard for Belial's safety created distrust and disgust. 
 ## Trivia
 
 
