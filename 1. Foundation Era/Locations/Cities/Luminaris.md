@@ -2,6 +2,10 @@
 tags: [location, city, geography, luminaris-province, capital]
 ---
 
+<!-- sparks:description -->
+Luminaris stands at the single point where the eastern and western branches of the Estroveil converge, their waters curving around the city's eastern and western edges and leaving the southern landing, where the streams meet again before the river continues downstream, as its working port. Raw grain, meat, leather, clay and ore come downriver from the farms, herds and quarries upstream, and the city's workshops turn them into glassware, furniture, clothing, tools, metal goods, candles and preserved food, which its merchants carry onward; this position has made Luminaris the manufacturing and cultural heart of the Vaeloran Coalition and among the best-supplied people in the province. Hemp, wool and wood feed the workshops, while wine, honey, cattle and game fill the tables of a dense population that houses itself close to the water for transport and daily needs; horses carry the traffic, barges tie at the landing, carters crowd the streets, and the smell of hot metal and tallow settles over the lower districts. The city was burned in the First Wayfire and rebuilt after the Blooming War, and it still measures its pride in what its hands produce; its people are patient craftsmen and careful merchants, and the rites of Hellenism mark the seasons in which the city works and rests.
+<!-- /sparks:description -->
+
 # City of Luminaris
 
 > A city of converging rivers and crafted goods, Luminaris stands where the Estroveil forks meet.
