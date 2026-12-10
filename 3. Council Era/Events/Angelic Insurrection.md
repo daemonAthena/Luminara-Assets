@@ -9,7 +9,7 @@ Several generations after the Blooming War era, the Technologist faction consoli
 
 The oligarchs took the name **Council of Angels**, stealing the title of the old parliament's assemblywomen, who were sworn to convey the exact will of their people. The Council are the intellectual elite, the descendants of a movement that began as whispers in the deep forums of Modellia's cloud.
 
-The Technocracy is the official name for the oligarchy. The region spans up north somewhat, and the [[LUDDITES]] refer to it colloquially as the South.
+The Technocracy is the official name for the oligarchy. The region spans up north somewhat, and the [[Luddites]] refer to it colloquially as the South.
 
 ## Origins in the Deep Forums
 

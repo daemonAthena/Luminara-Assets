@@ -1,10 +1,11 @@
 {
   "showInlineTitle": true,
-  "readableLineLength": true,
+  "readableLineLength": false,
   "strictLineBreaks": false,
   "foldHeading": true,
   "showLineNumber": true,
   "propertiesInDocument": "source",
   "newFileLocation": "current",
-  "attachmentFolderPath": "3. Council Era/images"
+  "attachmentFolderPath": "3. Council Era/images",
+  "alwaysUpdateLinks": true
 }

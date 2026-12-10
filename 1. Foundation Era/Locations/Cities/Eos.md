@@ -2,6 +2,5 @@
 tags: [ place, city, eos ]
 ---
 
-# Eos
 
-Eos is the trade heart of the island and the city at the center of the [[Province of Aurelia]]. Named for the light god, it was the home of [[Aurelia]], the golden-haired lieutenant of [[Seraphina]] during the [[History of the Blooming War|Blooming War]]. Under Ancien rule, Eos and the surrounding region of [[Greatmill]] were comparatively tolerant of trans women.
+Eos is a coastal port, and for centuries it has been the trade heart of the south and the richest city in Luminara. Its wealth rests on what the island yields, cattle, game, grain, hemp, honey, horses, wine, wood and wool, and on what its workshops make from it, coal, cheese, vinegar, candles and preserved food, together with a much larger trade in luxury goods that the account here does not itemize. The city was founded in the early decades of Era 1 by urban trans girls from the old world who settled a harbor town, and it has since led the Eosian trade federation, which has made it the place where Luminara's business is transacted. Eosian custom and the city's Trans Catholic faith give public life a language of ritual and obligation, though under Ancien rule Eos and the surrounding region of Greatmill were comparatively tolerant of trans women. Eos was also the home of the noble Aurelia, the golden-haired lieutenant of Seraphina during the Blooming War, so its pride is bound up with a conflict that shaped the realm around it, and some twenty thousand inhabitants live in a commercial and self-assured mood that the harbor's fortunes have made ordinary.

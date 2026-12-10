@@ -60,7 +60,7 @@ The map records 669 burgs.
 - [[Tenebren]]: capital of [[District-E]]; group capital; population value 18.963; coordinates 910.76, 306.38; culture [[Plumes]].
 - [[Eos]]: capital of [[The Aurelians]]; group capital; population value 16; coordinates 917.53, 586.23; culture [[Roses]].
 - [[Gristmill]]: capital of [[Seeded]]; group city; population value 16; coordinates 800.75, 653.91; culture [[Roses]].
-- [[Thronaria]]: capital of [[The Exconventica]]; group capital; population value 8; coordinates 1131.66, 504.08; culture [[Exconventica]].
+- [[Thronaria]]: capital of [[The Exconventica]]; group capital; population value 8; coordinates 1131.66, 504.08; culture [[2. Kingdom Era/Culture/Exconventica]].
 - [[Nuei Attica]]: capital of [[Arade]]; group capital; population value 53.231; coordinates 1143.9495849609375, 311.93341064453125; culture [[Dolls]].
 - [[Monadia]]: capital of [[District-L]]; group capital; population value 29.508; coordinates 431.7721252441406, 528.7238159179688; culture [[Dolls]].
 - [[Codium]]: capital of [[Codium]]; group city; population value 10.4; coordinates 702.704345703125, 698.2942504882812; culture [[Modellian]].

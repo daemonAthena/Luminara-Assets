@@ -15,6 +15,6 @@ Among themselves, they call themselves Luddites. The outside world calls them Ho
 
 They share many of the late [[Sakuya the Artificer]]'s values: rural culture, self-sufficiency, distrust of centralized power.
 
-They appreciate what the [[ROMANTICISTS]] are doing, but they see it as a lost cause. The Romanticists see the Luddites as somewhat in denial of the fact that they need to embrace the times.
+They appreciate what the [[Romanticists]] are doing, but they see it as a lost cause. The Romanticists see the Luddites as somewhat in denial of the fact that they need to embrace the times.
 
-See also: [[Hands-Free]], [[IPv7]], [[ELOWYNN]], [[VICTORIANS]], [[ARTEMAI]], [[SAKUYA]], [[ROMANTICISTS]]
+See also: [[Hands-Free]], [[IPv7]], [[ELOWYNN]], [[VICTORIANS]], [[ARTEMAI]], [[SAKUYA]], [[Romanticists]]

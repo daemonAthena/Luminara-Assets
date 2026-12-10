@@ -1,0 +1,1 @@
+Cercei is a 4tranner in spirit. She was always passing but did not believe others. She is literally brainworms incarnate. She is the end goal of a 4tranner, full transition is humanity's transition.

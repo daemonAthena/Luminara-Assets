@@ -25,6 +25,6 @@ The license does not stop the [[The Council of Angels|Technocracy]]. In an effec
 
 ## Relations
 
-The [[LUDDITES]] appreciate what the Romanticists are doing but see it as a lost cause. The Romanticists see the Luddites as somewhat in denial of the fact that they need to embrace the times.
+The [[Luddites]] appreciate what the Romanticists are doing but see it as a lost cause. The Romanticists see the Luddites as somewhat in denial of the fact that they need to embrace the times.
 
-See also: [[IPv7]], [[LUDDITES]], [[The Council of Angels]], [[The Princess]], [[Sakuya the Artificer]], [[LUMINET]], [[LITEBOW]]
+See also: [[IPv7]], [[Luddites]], [[The Council of Angels]], [[The Princess]], [[Sakuya the Artificer]], [[LUMINET]], [[LITEBOW]]

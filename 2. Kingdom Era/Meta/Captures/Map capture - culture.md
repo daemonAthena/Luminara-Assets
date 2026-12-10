@@ -34,7 +34,7 @@ The map records 23 cultures.
 - [[Aurelian]]: code Au; type Naval; 452 cells; area 68558; center cell 3356; expansionism 1; origins [[Wildlands]].
 - [[Valerians]]: code VA; type Generic; 0 cells; area 0; center cell 1509; expansionism 1; origins [[Roses]], [[Wayfire]].
 - [[Modellian]]: code Mo; type River; 183 cells; area 29010; center cell 3818; expansionism 1; origins [[Wildlands]].
-- [[Exconventica]]: code Ex; type Generic; 164 cells; area 25621; center cell 3003; expansionism 1; origins [[Wildlands]].
+- [[2. Kingdom Era/Culture/Exconventica]]: code Ex; type Generic; 164 cells; area 25621; center cell 3003; expansionism 1; origins [[Wildlands]].
 - [[Fidelans]]: code Fi; type Generic; 0 cells; area 0; center cell 3398; expansionism 1; origins [[Roses]].
 - [[Elder]]: code EL; type Generic; 0 cells; area 0; center cell 2476; expansionism 1; origins [[Wildlands]].
 - [[Grainwise]]: code GR; type Generic; 0 cells; area 0; center cell 3910; expansionism 1; origins [[Wildlands]].
@@ -48,8 +48,8 @@ The map records 23 cultures.
 - [[Violets]]: code Vi; type Hunting; 194 cells; area 32057; center cell 2400; expansionism 1; origins [[Wildlands]].
 - [[Eidaweiss]]: code Ei; type Generic; 162 cells; area 22752; center cell 3398; expansionism 1; origins [[Nuitveil]].
 - [[Nuitveil]]: code Nu; type Generic; 133 cells; area 17416; center cell 1894; expansionism 1; origins [[Wildlands]].
-- [[Orchid]]: code Or; type Generic; 156 cells; area 27126; center cell 2699; expansionism 1; origins [[Violets]], [[Exconventica]], [[Eidaweiss]].
-- [[Ameryllian]]: code Am; type Generic; 87 cells; area 14061; center cell 3469; expansionism 1; origins [[Aurelian]], [[Exconventica]].
+- [[Orchid]]: code Or; type Generic; 156 cells; area 27126; center cell 2699; expansionism 1; origins [[Violets]], [[2. Kingdom Era/Culture/Exconventica]], [[Eidaweiss]].
+- [[Ameryllian]]: code Am; type Generic; 87 cells; area 14061; center cell 3469; expansionism 1; origins [[Aurelian]], [[2. Kingdom Era/Culture/Exconventica]].
 
 # Membership
 
