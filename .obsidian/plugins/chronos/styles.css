@@ -1,0 +1,914 @@
+/* OVERRIDE CHRONOS DEAFULT SETTINGS FOR OBSIDIAN */
+/* Chronos theme variables mapped to Obsidian theme vars */
+.chronos-timeline-container {
+	/* neutrals / misc */
+	--chronos-semi-gray: hsla(0, 0%, 50%, 0.4);
+	--chronos-opacity: 0.2;
+
+	/* backgrounds & surfaces */
+	--chronos-bg-primary: var(--background-primary);
+	--chronos-bg-secondary: var(--background-secondary);
+
+	/* text */
+	--chronos-text-normal: var(--text-normal);
+	--chronos-text-muted: var(--text-muted);
+	--chronos-text-on-accent: var(--text-on-accent);
+	--chronos-bg-text: var(--text-on-primary);
+
+	/* accent / interactive */
+	--chronos-accent: var(--interactive-accent);
+	--chronos-accent-hover: var(--interactive-accent-hover);
+	--chronos-accent-alpha: hsl(
+		var(--accent-h) var(--accent-s) var(--accent-l) / 0.2
+	);
+	--chronos-interactive: var(--interactive-accent);
+	--chronos-interactive-hover: var(--interactive-accent-hover);
+
+	/* borders / focus */
+	--chronos-border: var(--text-muted);
+	--chronos-border-active: rgba(3, 102, 214, 0.5);
+
+	/* radius / icons */
+	--chronos-radius: 6px;
+	--chronos-radius-small: 3px;
+	--chronos-icon-color: var(--text-muted);
+
+	/* palette */
+	--chronos-color-red: var(--color-red);
+	--chronos-color-red-rgb: var(--color-red-rgb);
+
+	--chronos-color-green: var(--color-green);
+	--chronos-color-green-rgb: var(--color-green-rgb);
+
+	--chronos-color-blue: var(--color-blue);
+	--chronos-color-blue-rgb: var(--color-blue-rgb);
+
+	--chronos-color-yellow: var(--color-yellow);
+	--chronos-color-yellow-rgb: var(--color-yellow-rgb);
+
+	--chronos-color-orange: var(--color-orange);
+	--chronos-color-orange-rgb: var(--color-orange-rgb);
+
+	--chronos-color-purple: var(--color-purple);
+	--chronos-color-purple-rgb: var(--color-purple-rgb);
+
+	--chronos-color-pink: var(--color-pink);
+	--chronos-color-pink-rgb: var(--color-pink-rgb);
+
+	--chronos-color-cyan: var(--color-cyan);
+	--chronos-color-cyan-rgb: var(--color-cyan-rgb);
+}
+
+.workspace-leaf-content[data-type="chronos-timeline"] .view-content {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.chronos-error-message-container {
+	padding: 1rem 1.5rem;
+}
+
+.chronos-timeline-container .vis-timeline:nth-child(n) {
+	border: 1px solid transparent;
+	border-radius: 0;
+	cursor: default;
+}
+
+.chronos-timeline-container .vis-timeline:hover:nth-child(n) {
+	border-radius: 0;
+}
+
+.chronos-timeline-container .vis-timeline.vis-active:nth-child(n) {
+	border-color: hsla(var(--color-accent-hsl), 0.5);
+	border-radius: 0;
+}
+
+.chronos-timeline-container .vis-label:nth-child(n) {
+	color: var(--text-muted);
+}
+
+.chronos-timeline-container .vis-custom-time:nth-child(n),
+.chronos-timeline-container .vis-custom-time-marker:nth-child(n) {
+	color: var(--color-base-00);
+	background-color: var(--color-base-70);
+}
+
+.chronos-timeline-container .vis-item.vis-background {
+	background-color: hsla(var(--color-accent-hsl), 0.2);
+	color: var(--text-on-primary);
+}
+
+.chronos-timeline-container .vis-item:nth-child(n) {
+	border-radius: var(--radius-s);
+}
+
+.chronos-timeline-container .vis-item {
+	border-color: var(--color-accent);
+}
+
+.chronos-timeline-container
+	.vis-item.with-caps:not(.vis-background):nth-child(n) {
+	border-radius: 50px;
+}
+
+.chronos-timeline-container .vis-time-axis .vis-grid.vis-minor:nth-child(n) {
+	border-color: var(--chronos-semi-gray);
+}
+
+.chronos-timeline-container .vis-minor:nth-child(n) {
+	color: var(--text-muted);
+}
+
+.chronos-timeline-container .vis-major:nth-child(n) {
+	color: var(--text-muted);
+}
+
+/* Link styles*/
+.chronos-timeline-container .is-link:nth-child(n) {
+	cursor: pointer;
+}
+
+.chronos-timeline-container .is-link .vis-item-content:nth-child(n) {
+	text-transform: none;
+	text-decoration: underline solid currentColor;
+	text-underline-offset: 5px;
+}
+
+.chronos-timeline-container .vis-dot:nth-child(n),
+.chronos-timeline-container .vis-line:nth-child(n) {
+	background-color: var(--interactive-accent);
+	color: var(--interactive-accent);
+}
+
+/* Prevent Obsidian Live Preview from rounding the block on hover */
+.cm-preview-code-block.cm-embed-block.cm-lang-chronos:hover:nth-child(n) {
+	border-radius: 0;
+}
+
+.chronos-ai-edit-title {
+	margin-inline-start: var(--size-4-6);
+}
+
+.chronos-ai-edit-content {
+	padding: var(--size-4-4) var(--size-4-6);
+}
+
+.chronos-ai-edit-textarea {
+	width: 100%;
+	resize: vertical;
+}
+
+.chronos-ai-edit-accessible-label {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+.chronos-ai-edit-request {
+	background-color: var(--background-modifier-form-field);
+	border: var(--input-border-width, 1px) solid
+		var(--background-modifier-border);
+	border-radius: var(--input-radius);
+	padding: var(--size-4-2) var(--size-4-3);
+	font: inherit;
+}
+
+.chronos-ai-edit-details {
+	margin-block: 0.75em;
+}
+
+.chronos-ai-edit-details summary {
+	cursor: pointer;
+}
+
+.chronos-ai-edit-details > .chronos-ai-edit-original,
+.chronos-ai-edit-details > .chronos-ai-edit-diff {
+	margin-top: var(--size-4-2);
+}
+
+.chronos-ai-edit-original {
+	max-height: 16em;
+	overflow: auto;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	user-select: text;
+	background-color: var(--background-secondary);
+	border-radius: var(--input-radius);
+	padding: var(--size-4-3);
+}
+
+.chronos-ai-edit-provider {
+	color: var(--text-muted);
+	font-size: var(--font-smallest);
+	text-align: right;
+	margin-top: var(--size-4-1);
+	overflow-wrap: anywhere;
+}
+
+button.mod-loading.chronos-ai-edit-generating {
+	color: var(--text-color);
+}
+
+button.mod-loading.chronos-ai-edit-generating::after {
+	display: none;
+}
+
+.chronos-ai-edit-generating::before {
+	content: "";
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	margin-inline-end: var(--size-4-2);
+	border: 2px solid currentColor;
+	border-right-color: transparent;
+	border-radius: 50%;
+	vertical-align: -0.15em;
+	animation: chronos-ai-edit-spin 0.8s linear infinite;
+}
+
+@keyframes chronos-ai-edit-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.chronos-ai-edit-generating::before {
+		animation: none;
+	}
+}
+
+.chronos-ai-edit-diff {
+	max-height: 20em;
+	min-height: 4em;
+	overflow: auto;
+	white-space: pre;
+	font-family: var(--font-monospace);
+	border: var(--input-border-width, 1px) solid
+		var(--background-modifier-border);
+	border-radius: var(--input-radius);
+	padding-bottom: var(--size-4-3);
+}
+
+.chronos-ai-edit-diff > div {
+	display: block;
+	min-width: max-content;
+}
+
+.chronos-ai-preview-timeline {
+	min-height: 200px;
+	margin-top: var(--size-4-2);
+	margin-bottom: var(--size-4-4);
+}
+
+.chronos-ai-edit-diff-added {
+	background: rgba(var(--color-green-rgb), 0.2);
+	border-left: 3px solid var(--color-green);
+}
+
+.chronos-ai-edit-diff-removed {
+	background: rgba(var(--color-red-rgb), 0.2);
+	border-left: 3px solid var(--color-red);
+}
+
+.chronos-ai-edit-diff-unchanged {
+	border-left: 3px solid transparent;
+}
+
+/* Keep Obsidian's code-block edit control above Chronos timeline layers. */
+.cm-preview-code-block.cm-embed-block.cm-lang-chronos {
+	isolation: isolate;
+}
+
+.cm-preview-code-block.cm-embed-block.cm-lang-chronos .edit-block-button,
+.cm-preview-code-block.cm-embed-block.cm-lang-chronos ~ .edit-block-button,
+.block-language-chronos ~ .edit-block-button:nth-child(n) {
+	z-index: 10001 !important;
+	cursor: pointer;
+}
+
+.vis-custom-time[title]::after {
+	content: attr(title);
+	display: none;
+}
+
+.chronos-setting-header {
+	color: var(--text-muted);
+}
+.chronos-setting-p {
+	color: var(--text-muted);
+	margin-left: 1em;
+}
+
+.chronos-settings-md-container {
+	min-height: 250px;
+	width: 100%;
+	overflow-y: auto;
+	padding: 1rem;
+	border: 1px solid var(--interactive-border-color);
+	background-color: var(--color-base-20);
+	border-radius: 5px;
+	font-family:
+		var(--font-monospace), "Source Code Pro", "Courier New", monospace;
+}
+
+.chronos-settings .mod-cta,
+.chronos-settings a {
+	margin-left: 1rem;
+	cursor: pointer;
+}
+.chronos-settings .mod-cta {
+	margin-top: 0.75rem;
+}
+
+.ai-setting.is-disabled {
+	display: none;
+}
+
+/* Width toggle button */
+.chronos-width-toggle:nth-child(n) {
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	z-index: 1000;
+	color: var(--text-normal);
+	background-color: transparent;
+	border: none;
+	border-radius: var(--clickable-icon-radius);
+	padding: var(--size-2-2) var(--size-2-3);
+	cursor: pointer;
+	font-size: 10px;
+	opacity: 0;
+	transition: opacity 0.2s ease;
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	white-space: nowrap;
+	box-shadow: none;
+}
+
+.chronos-width-toggle:hover:nth-child(n) {
+	background-color: var(--background-modifier-hover);
+}
+
+.chronos-snippet-menu-button {
+	margin-inline-start: 0.5rem;
+	padding: 1px 8px;
+	margin: 0.25rem 0.5rem;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 999px;
+	background: var(--background-secondary);
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	line-height: 1.5;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.chronos-snippet-menu-button:hover {
+	background: var(--background-modifier-hover);
+	color: var(--text-normal);
+}
+
+.chronos-snippet-menu-button:focus-visible {
+	outline: 2px solid var(--interactive-accent);
+	outline-offset: 2px;
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-comment {
+	color: var(--text-faint);
+	font-style: italic;
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-directive {
+	color: var(--color-accent);
+	font-weight: 600;
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-item-marker {
+	color: var(--text-faint);
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-date {
+	color: var(--color-orange);
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-date-range-separator {
+	color: var(--text-muted);
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-group {
+	color: var(--color-green);
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-color {
+	color: var(--color-purple);
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-link {
+	color: var(--color-blue);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-flag {
+	color: var(--color-cyan);
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-separator {
+	color: var(--text-muted);
+}
+
+:is(.cm-editor, .chronos-ai-edit-original) .cm-chronos-description {
+	color: var(--text-muted);
+}
+
+.chronos-timeline-container:hover .chronos-width-toggle {
+	opacity: 1;
+}
+
+/* Refit button (from library), matched to the other corner buttons */
+.chronos-timeline-container .chronos-timeline-refit-button:nth-child(n) {
+	padding: var(--size-2-2) var(--size-2-3);
+	border-radius: var(--clickable-icon-radius);
+}
+
+.chronos-timeline-container .chronos-timeline-refit-button:hover:nth-child(n) {
+	background-color: var(--background-modifier-hover);
+}
+
+/* Timeline options (...) button */
+.chronos-timeline-menu:nth-child(n) {
+	position: absolute;
+	bottom: 5px;
+	left: 5px;
+	z-index: 1000;
+	display: flex;
+	align-items: center;
+	padding: var(--size-2-2) var(--size-2-3);
+	color: var(--text-normal);
+	background-color: transparent;
+	border: none;
+	border-radius: var(--clickable-icon-radius);
+	box-shadow: none;
+	cursor: pointer;
+	opacity: 0;
+	transition: opacity 0.2s ease;
+}
+
+.chronos-timeline-menu:hover:nth-child(n) {
+	background-color: var(--background-modifier-hover);
+}
+
+.chronos-timeline-menu svg {
+	width: var(--icon-s);
+	height: var(--icon-s);
+}
+
+.chronos-timeline-container:hover .chronos-timeline-menu {
+	opacity: 1;
+}
+
+/* Plugin settings: item gap inputs */
+.chronos-settings .chronos-gap-label {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+.chronos-settings .chronos-gap-input {
+	width: 4.5rem;
+}
+
+/* Translucent items (ranges and single-date boxes; dots, lines and markers are softened by the library) */
+.chronos-timeline-container.chronos-translucent
+	.vis-item.vis-range:not(.vis-background):nth-child(n),
+.chronos-timeline-container.chronos-translucent .vis-item.vis-box:nth-child(n) {
+	border: 1px solid transparent;
+	background-color: color-mix(
+		in srgb,
+		var(--chronos-item-color, var(--interactive-accent)) 75%,
+		transparent
+	);
+	color: var(--text-on-accent);
+}
+
+/* Overflowing range titles */
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-range:not(.vis-background):nth-child(n),
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-range:not(.vis-background)
+	.vis-item-overflow:nth-child(n) {
+	overflow: visible;
+}
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-range:not(.vis-background)
+	.vis-item-content:nth-child(n) {
+	white-space: nowrap;
+	overflow: visible;
+}
+
+/* Periods (background items) overflow their titles the same way */
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-background:nth-child(n),
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-background
+	.vis-item-overflow:nth-child(n) {
+	overflow: visible;
+}
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-background
+	.vis-item-content:nth-child(n) {
+	white-space: nowrap;
+	overflow: visible;
+}
+
+/* Hard-edged outline so the overflow text stays readable. For translucent boxes the outline is the box color pre-blended over the background (opaque), so it matches the box instead of compounding alpha. */
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-range:not(.vis-background) {
+	--chronos-range-outline: var(
+		--chronos-item-color,
+		var(--interactive-accent)
+	);
+}
+.chronos-timeline-container.chronos-range-overflow.chronos-translucent
+	.vis-item.vis-range:not(.vis-background) {
+	--chronos-range-outline: color-mix(
+		in srgb,
+		var(--chronos-item-color, var(--interactive-accent)) 75%,
+		var(--chronos-bg-secondary)
+	);
+}
+.chronos-timeline-container.chronos-range-overflow
+	.vis-item.vis-range:not(.vis-background)
+	.vis-item-content:nth-child(n) {
+	text-shadow:
+		-1px 0 0 var(--chronos-range-outline),
+		1px 0 0 var(--chronos-range-outline),
+		0 -1px 0 var(--chronos-range-outline),
+		0 1px 0 var(--chronos-range-outline),
+		-1px -1px 0 var(--chronos-range-outline),
+		1px -1px 0 var(--chronos-range-outline),
+		-1px 1px 0 var(--chronos-range-outline),
+		1px 1px 0 var(--chronos-range-outline);
+}
+
+/* Dynamic width using CSS custom property */
+.chronos-width-expanded:nth-child(n) {
+	width: calc(var(--chronos-editor-width) - 2rem);
+	position: relative;
+	left: 50%;
+	transform: translateX(-50%);
+	transition:
+		width 0.3s ease,
+		left 0.3s ease,
+		transform 0.3s ease;
+	overflow: visible;
+}
+
+/* grandparent of chronos timeline elements - the code block containing it. animates transition on minimize */
+.cm-preview-code-block.cm-lang-chronos {
+	transition:
+		width 0.3s ease,
+		left 0.3s ease,
+		transform 0.3s ease;
+}
+
+.chronos-folder-list-modal-muted-text {
+	color: var(--text-muted);
+}
+
+.chronos-changelog-view:nth-child(n) {
+	padding: 1.5rem;
+	overflow-y: auto;
+}
+
+.chronos-changelog-title {
+	margin-bottom: 0.5rem;
+	color: var(--text-normal);
+}
+
+.chronos-changelog-releases-link {
+	display: block;
+	font-size: 0.9em;
+	color: var(--text-accent);
+	text-decoration: none;
+	margin-bottom: 1rem;
+}
+
+.chronos-changelog-releases-link:hover {
+	text-decoration: underline;
+	color: var(--text-accent-hover);
+}
+
+.chronos-changelog-separator {
+	border: none;
+	border-top: 1px solid var(--background-modifier-border);
+	margin: 1rem 0;
+}
+
+.chronos-changelog-entry {
+	margin-bottom: 2rem;
+}
+
+.chronos-changelog-entry:last-child {
+	margin-bottom: 0;
+}
+
+.chronos-changelog-header {
+	font-size: 1.2rem;
+	font-weight: bold;
+	color: var(--interactive-accent);
+	margin-bottom: 1rem;
+}
+
+.chronos-changelog-content {
+	line-height: 1.6;
+	color: var(--text-normal);
+}
+
+.chronos-changelog-content h2,
+.chronos-changelog-content h3,
+.chronos-changelog-content h4 {
+	margin-top: 1rem;
+	margin-bottom: 0.5rem;
+	color: var(--text-normal);
+}
+
+.chronos-changelog-content h2 {
+	font-size: 1.2em;
+}
+
+.chronos-changelog-content h3 {
+	font-size: 1.1em;
+}
+
+.chronos-changelog-content ul,
+.chronos-changelog-content ol {
+	margin-left: 1.5rem;
+	margin-bottom: 0.5rem;
+	padding-left: 0.5rem;
+	list-style-position: outside;
+}
+
+.chronos-changelog-content ul {
+	list-style-type: disc;
+}
+
+.chronos-changelog-content ol {
+	list-style-type: decimal;
+}
+
+.chronos-changelog-content li {
+	margin-bottom: 0.3rem;
+	color: var(--text-normal);
+	display: list-item;
+}
+
+.chronos-changelog-content p {
+	margin-bottom: 0.5rem;
+	color: var(--text-normal);
+}
+
+.chronos-changelog-content code {
+	background: var(--background-secondary);
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 0.9em;
+	font-family: var(--font-monospace);
+}
+
+.chronos-changelog-content pre {
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	margin: 1rem 0;
+	padding: 1rem;
+	overflow-x: auto;
+	position: relative;
+}
+
+.chronos-changelog-content pre code {
+	background: transparent;
+	padding: 0;
+	border-radius: 0;
+	font-size: 0.85em;
+	font-family: var(--font-monospace);
+}
+
+.chronos-changelog-content .copy-code-button {
+	position: absolute;
+	top: 0.5rem;
+	right: 0.5rem;
+	cursor: pointer;
+}
+
+.chronos-changelog-content strong {
+	color: var(--text-normal);
+	font-weight: 600;
+}
+
+.chronos-changelog-content img {
+	margin: 2rem 0;
+	border: 1px solid var(--text-muted);
+	border-radius: var(--radius-s);
+}
+
+.chronos-changelog-support {
+	margin-top: 1rem;
+	padding-bottom: 4rem;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.chronos-changelog-support-text {
+	color: var(--text-muted);
+	font-style: italic;
+	font-size: 0.9em;
+}
+
+.chronos-changelog-support a {
+	display: inline-block;
+}
+
+.chronos-changelog-support img {
+	border: none;
+	margin: 0;
+	transition: transform 0.2s ease;
+}
+
+.chronos-changelog-support img:hover {
+	transform: scale(1.05);
+}
+
+.chronos-changelog-hire-text {
+	margin-top: 1rem;
+	text-align: center;
+	color: var(--text-muted);
+	font-style: italic;
+	font-size: 0.85em;
+}
+
+.chronos-changelog-hire-text a {
+	color: var(--text-accent);
+	text-decoration: none;
+}
+
+.chronos-changelog-hire-text a:hover {
+	text-decoration: underline;
+}
+
+.chronos-releases-link {
+	margin-top: 0rem;
+	margin-bottom: 1rem;
+	padding-left: 1rem;
+}
+
+.chronos-releases-link a {
+	color: var(--text-accent);
+	text-decoration: none;
+}
+
+.chronos-releases-link a:hover {
+	text-decoration: underline;
+}
+
+.chronos-changelog-checkbox-container {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+	font-size: smaller;
+	color: var(--text-muted);
+}
+
+.chronos-changelog-checkbox {
+	cursor: pointer;
+}
+
+.bmc-styled-link {
+	display: inline-block;
+	padding: 12px 18px;
+	background-color: #ffdd00;
+	color: #000000;
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 24px;
+	text-decoration: none;
+	border-radius: 8px;
+	border: 1px solid #000000;
+	cursor: pointer;
+	transition:
+		transform 0.2s ease,
+		background-color 0.2s ease;
+}
+
+.bmc-styled-link:focus,
+.chronos-changelog-checkbox:focus,
+.chronos-changelog-hire-text a:focus {
+	outline: 2px solid var(--text-accent);
+	outline-offset: 4px;
+}
+.bmc-styled-link:hover {
+	transform: scale(1.05);
+	text-decoration: none;
+	color: #000000;
+}
+
+.chronos-bases-view-container {
+	padding: 2rem;
+}
+
+/* Reduce padding when in the side-bars. */
+:is(.mod-right-split, .mod-left-split) .chronos-bases-view-container {
+	padding: 0.5rem;
+}
+
+.chronos-bases-view-timeline-container
+	.chronos-error-message-container:nth-child(n) {
+	color: var(--text-normal);
+}
+
+.chronos-empty-message {
+	font-size: larger;
+	font-weight: bold;
+}
+
+.chronos-instructions-link {
+	display: block;
+	margin-top: 0.5em;
+}
+
+.chronos-underlined-link {
+	text-decoration: underline;
+}
+
+/* 1px element at the pointer, used to anchor tooltips for period items */
+.chronos-tooltip-anchor {
+	position: fixed;
+	left: var(--chronos-tooltip-x);
+	top: var(--chronos-tooltip-y);
+	width: 1px;
+	height: 1px;
+	pointer-events: none;
+}
+
+/* Bases view: skipped-notes warning */
+.chronos-bases-warning {
+	margin-top: var(--size-4-2);
+	padding: var(--size-4-1) var(--size-4-2);
+	border: 1px solid var(--background-modifier-border);
+	border-left: 3px solid var(--text-warning);
+	border-radius: var(--radius-s);
+	background-color: var(--background-secondary);
+	font-size: var(--font-ui-small);
+}
+.chronos-bases-warning summary {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-1);
+	cursor: pointer;
+	color: var(--text-warning);
+}
+.chronos-bases-warning-icon {
+	display: inline-flex;
+}
+.chronos-bases-warning-icon svg {
+	width: var(--icon-s);
+	height: var(--icon-s);
+}
+.chronos-bases-warning-hint {
+	margin: var(--size-4-1) 0;
+	color: var(--text-muted);
+}
+.chronos-bases-warning ul {
+	max-height: 200px;
+	margin: 0;
+	overflow-y: auto;
+}
+.chronos-bases-warning-values {
+	color: var(--text-muted);
+}
+.chronos-bases-warning summary::marker,
+.chronos-bases-warning summary::-webkit-details-marker {
+	display: none;
+}
+.chronos-bases-warning-chevron {
+	display: inline-flex;
+	color: var(--text-muted);
+	transition: transform 0.15s ease;
+}
+.chronos-bases-warning-chevron svg {
+	width: var(--icon-s);
+	height: var(--icon-s);
+}
+.chronos-bases-warning[open] .chronos-bases-warning-chevron {
+	transform: rotate(90deg);
+}

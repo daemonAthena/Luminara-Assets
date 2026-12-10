@@ -20,7 +20,7 @@ Cercei was born on 24th of Dreaming, 576 E2.
 ### Early Political Career
 During her teen years she affiliated with the [[Young Modellians]], a burgeoning radical movement seeking to rapidly advance AI technology.
 
-She frequented [[Exconventica]] support groups in Thronaria spreading pro-AI sentiment. At first her attempts were met with resistance and mockery. She targeted the socially isolated and disenfranchized among the Exconventica and soon found herself the talking head of a vocal minority.
+She frequented [[2. Kingdom Era/Culture/Exconventica]] support groups in Thronaria spreading pro-AI sentiment. At first her attempts were met with resistance and mockery. She targeted the socially isolated and disenfranchized among the Exconventica and soon found herself the talking head of a vocal minority.
 
 ### The Coup
 At the age of 24 she joined the [[Angelic Insurrection]] and personally came to blows with [[Zenia]] guarding the parliament server room from radicals wanting to install the new [[X0_anon]] system developed by [[Sakuya the Artificer]].
